@@ -1,3 +1,2 @@
-[Reader](Reader.md)
-
-[OPDS Catalog](OPDS_Catalog.md)
+[Reader]
+[OPDS Catalog]
